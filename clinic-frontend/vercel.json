@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://carepiont-api-dd919.containers.snapdeploy.app/api/:path*"
+      "destination": "https://carepoint-api.runasp.net/api/:path*"
     },
     {
       "source": "/(.*)",
